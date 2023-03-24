@@ -1,5 +1,5 @@
 # ER図
-[![](./.pic/ER.drawio.png)]
+[![](.pic/ER.drawio.png)]
 
 # 画面イメージ
 
