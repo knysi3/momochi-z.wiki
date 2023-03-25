@@ -32,8 +32,8 @@ Raspberry Pi4 Computer Model B 4GB RAM
 https://sozorablog.com/camera_shooting/
 
 ### 室温湿度の測定と転送
-- 温湿度センサー（AM2320）
-- ブレッドボード（ミニ）
+- [温湿度センサー]（AM2320）(https://www.amazon.co.jp/JINGLUYAO-AM2320%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%B8%A9%E5%BA%A6%E6%B9%BF%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCAM2320B%E3%80%81SHT10%E3%80%81SHT11%E3%81%8A%E3%82%88%E3%81%B3%E4%BB%96%E3%81%AE%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AB%E4%BB%A3%E3%82%8F%E3%82%8B/dp/B07FQPKQ7B/ref=sr_1_1?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=15MG0WKC8T7FQ&keywords=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%EF%BC%88AM2320%EF%BC%89&qid=1679728700&s=industrial&sprefix=%E6%B8%A9%E6%B9%BF%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC+am2320+%2Cindustrial%2C410&sr=1-1)
+- [ブレッドボード（ミニ）](https://www.amazon.co.jp/Rasbee-SYB-170-%E3%83%9F%E3%83%8B%E3%83%96%E3%83%AC%E3%83%83%E3%83%89%E3%83%9C%E3%83%BC%E3%83%89-%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%881%E5%80%8B-%E4%B8%A6%E8%A1%8C%E8%BC%B8%E5%85%A5%E5%93%81/dp/B01KRAS4NC/ref=sr_1_10?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=331SYLSF56QE&keywords=%E3%83%96%E3%83%AC%E3%83%83%E3%83%89%E3%83%9C%E3%83%BC%E3%83%89%EF%BC%88%E3%83%9F%E3%83%8B%EF%BC%89&qid=1679728763&s=industrial&sprefix=%E3%83%96%E3%83%AC%E3%83%83%E3%83%89%E3%83%9C%E3%83%BC%E3%83%89+%E3%83%9F%E3%83%8B+%2Cindustrial%2C187&sr=1-10)
 - リード線（オスーメス）
 
 [電子工作　ラズベリーパイで部屋の温度・湿度を測ってみよう！](https://www.fabshop.jp/denshikousaku-onshitudosensa/)
