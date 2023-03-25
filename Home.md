@@ -1,6 +1,19 @@
 ## アーキテクチャ図
 
-## Raspberry Pi 必要機能
+## Raspberry Pi
+Raspberry Pi4 Computer Model B 4GB RAM
+- SoC：Broadcom BCM2711
+- CPU：1.5GHz クアッドコア Cortex-A72（ARMv8、64bit L1=32KB、L2=1M）
+- メモリー：4GB LPDDR4 RAM
+- メモリーカードスロット：micro SDメモリーカード
+- ビデオ出力：micro HDMI×2 (4Kデュアル)
+- USB：USB2.0×2、USB3.0×2
+- Ethernet：10/100/1000 Base-T
+- WiFi：IEEE 802.11 b/g/n/ac 2.4/5GHz デュアルバンド
+- Bluetooth：Bluetooth5.0
+- 電源：USB type Cソケット 5V 3.0A / 2.54mm ピンヘッダー / PoE（要オプションPoE HAT）
+- サイズ：85×56×18mm
+
 ### 動画の撮影と転送
 
 ### 室温湿度の測定と転送
