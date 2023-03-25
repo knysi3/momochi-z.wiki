@@ -1,8 +1,9 @@
 ## Overview
 ペットのヘルスをサポートするスマートペットデバイス<br>
-ペットと一緒に元気に仲良くくらそう
+ペットと一緒に元気に仲良くくらそう！
 
 ## アーキテクチャ図
+検討中
 
 ## Raspberry Pi
 Raspberry Pi4 Computer Model B 4GB RAM
@@ -38,6 +39,7 @@ https://sozorablog.com/camera_shooting/
 - [リード線（オスーメス）](https://www.amazon.co.jp/DiyStudio-20CM-ジャンパー線多色デュポンワイヤー120pcs、28AWGケーブル-ブレッドボード・ジャンパーワイヤー、オス-メス・オス-オス・メス-メスピッチ2-54mm-40Pin【2021人気限定】/dp/B07LG6R78R)
 
 ### 体重の測定と転送
+[ラズパイを使って、重さをはかるよ](https://zenn.dev/kotaproj/articles/f0e0337c68a0057ec21c)
 これを使えば簡単にできそう。<br>
 [デジタルロードセル 電子スケール ロードセル計量センサ](https://www.amazon.co.jp/HX711ロードセルモジュール-24位精度ADモジュール-圧力センサーモジュール-Arduino-重量センサ5KG/dp/B07JL7NP3F)
 
@@ -55,10 +57,7 @@ https://sozorablog.com/camera_shooting/
 ## 画面遷移図
 ![](https://github.com/knysi3/momochi-z/blob/main/.pic/ScreenTrnDiagram.drawio.png)
 
-
 ## ER図
 ![](https://github.com/knysi3/momochi-z/blob/main/.pic/ER.drawio.png)
-
-
 
 ## 機能一覧
