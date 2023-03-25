@@ -23,7 +23,7 @@ Amazon Kinesis Video Streamsを使う<br>
 https://aws.amazon.com/jp/kinesis/video-streams/
 
 どのようなカメラを買えばよいか？
-カメラモジュールV2? カメラモジュールV3?
+カメラモジュールV2?<br>カメラモジュールV3?<br>
 https://sozorablog.com/camera_shooting/
 
 ### 室温湿度の測定と転送
