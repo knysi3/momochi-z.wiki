@@ -19,6 +19,12 @@ Raspberry Pi4 Computer Model B 4GB RAM
 - サイズ：85×56×18mm
 
 ### 動画の撮影と転送
+Amazon Kinesis Video Streamsを使う<br>
+https://aws.amazon.com/jp/kinesis/video-streams/
+
+どのようなカメラを買えばよいか？
+カメラモジュールV2? カメラモジュールV3?
+https://sozorablog.com/camera_shooting/
 
 ### 室温湿度の測定と転送
 
