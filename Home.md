@@ -33,6 +33,7 @@ Raspberry Pi4 Computer Model B 4GB RAM
 |カレンダー機能|カレンダー機能|
 
 ## 画面遷移図
+![](https://github.com/knysi3/momochi-z/blob/main/.pic/ScreenTrnDiagram.drawio.png)
 
 
 ## ER図
