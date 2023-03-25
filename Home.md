@@ -32,15 +32,14 @@ Raspberry Pi4 Computer Model B 4GB RAM
 https://sozorablog.com/camera_shooting/
 
 ### 室温湿度の測定と転送
-- [温湿度センサー（AM2320）](https://www.amazon.co.jp/JINGLUYAO-AM2320%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%B8%A9%E5%BA%A6%E6%B9%BF%E5%BA%A6%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BCAM2320B%E3%80%81SHT10%E3%80%81SHT11%E3%81%8A%E3%82%88%E3%81%B3%E4%BB%96%E3%81%AE%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AB%E4%BB%A3%E3%82%8F%E3%82%8B/dp/B07FQPKQ7B)
-- [ブレッドボード（ミニ）](https://www.amazon.co.jp/Rasbee-SYB-170-%E3%83%9F%E3%83%8B%E3%83%96%E3%83%AC%E3%83%83%E3%83%89%E3%83%9C%E3%83%BC%E3%83%89-%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%881%E5%80%8B-%E4%B8%A6%E8%A1%8C%E8%BC%B8%E5%85%A5%E5%93%81/dp/B01KRAS4NC/)
-- [リード線（オスーメス）](https://www.amazon.co.jp/DiyStudio-20CM-%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC%E7%B7%9A%E5%A4%9A%E8%89%B2%E3%83%87%E3%83%A5%E3%83%9D%E3%83%B3%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC120pcs%E3%80%8128AWG%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB-%E3%83%96%E3%83%AC%E3%83%83%E3%83%89%E3%83%9C%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%80%81%E3%82%AA%E3%82%B9-%E3%83%A1%E3%82%B9%E3%83%BB%E3%82%AA%E3%82%B9-%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%A1%E3%82%B9-%E3%83%A1%E3%82%B9%E3%83%94%E3%83%83%E3%83%812-54mm-40Pin%E3%80%902021%E4%BA%BA%E6%B0%97%E9%99%90%E5%AE%9A%E3%80%91/dp/B07LG6R78R)
-
 [電子工作　ラズベリーパイで部屋の温度・湿度を測ってみよう！](https://www.fabshop.jp/denshikousaku-onshitudosensa/)
+- [温湿度センサー（AM2320）](https://www.amazon.co.jp/JINGLUYAO-AM2320デジタル温度湿度センサーAM2320B、SHT10、SHT11および他のシリーズに代わる/dp/B07FQPKQ7B)
+- [ブレッドボード（ミニ）](https://www.amazon.co.jp/Rasbee-SYB-170-ミニブレッドボード-ホワイト1個-並行輸入品/dp/B01KRAS4NC/)
+- [リード線（オスーメス）](https://www.amazon.co.jp/DiyStudio-20CM-ジャンパー線多色デュポンワイヤー120pcs、28AWGケーブル-ブレッドボード・ジャンパーワイヤー、オス-メス・オス-オス・メス-メスピッチ2-54mm-40Pin【2021人気限定】/dp/B07LG6R78R)
 
 ### 体重の測定と転送
 これを使えば簡単にできそう。<br>
-[デジタルロードセル 電子スケール ロードセル計量センサ](https://www.amazon.co.jp/HX711%E3%83%AD%E3%83%BC%E3%83%89%E3%82%BB%E3%83%AB%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-24%E4%BD%8D%E7%B2%BE%E5%BA%A6AD%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-%E5%9C%A7%E5%8A%9B%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB-Arduino-%E9%87%8D%E9%87%8F%E3%82%BB%E3%83%B3%E3%82%B55KG/dp/B07JL7NP3F)
+[デジタルロードセル 電子スケール ロードセル計量センサ](https://www.amazon.co.jp/HX711ロードセルモジュール-24位精度ADモジュール-圧力センサーモジュール-Arduino-重量センサ5KG/dp/B07JL7NP3F)
 
 ## 画面一覧
 |画面|機能詳細|
