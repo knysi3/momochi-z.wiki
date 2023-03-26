@@ -33,21 +33,15 @@ Raspberry Pi4 Computer Model B 4GB RAM
 
 ### 動画の撮影と転送
 [Amazon Kinesis Video Streams](https://aws.amazon.com/jp/kinesis/video-streams/)を使う<br>S3への動画保存も可能
-
-どのようなカメラを買えばよいか？
-カメラモジュールV2?<br>カメラモジュールV3?<br>
-https://sozorablog.com/camera_shooting/
+Amazon Kinesis Video Streamsを使ってLiveStreamができることころまでする
 
 ### 室温湿度の測定と転送
 [電子工作　ラズベリーパイで部屋の温度・湿度を測ってみよう！](https://www.fabshop.jp/denshikousaku-onshitudosensa/)
-- [温湿度センサー（AM2320）](https://www.amazon.co.jp/JINGLUYAO-AM2320デジタル温度湿度センサーAM2320B、SHT10、SHT11および他のシリーズに代わる/dp/B07FQPKQ7B)
-- [ブレッドボード（ミニ）](https://www.amazon.co.jp/Rasbee-SYB-170-ミニブレッドボード-ホワイト1個-並行輸入品/dp/B01KRAS4NC/)
-- [リード線（オスーメス）](https://www.amazon.co.jp/DiyStudio-20CM-ジャンパー線多色デュポンワイヤー120pcs、28AWGケーブル-ブレッドボード・ジャンパーワイヤー、オス-メス・オス-オス・メス-メスピッチ2-54mm-40Pin【2021人気限定】/dp/B07LG6R78R)
+校正が必要
 
 ### 体重の測定と転送
 [ラズパイを使って、重さをはかるよ](https://zenn.dev/kotaproj/articles/f0e0337c68a0057ec21c)
-これを使えば簡単にできそう。<br>
-[デジタルロードセル 電子スケール ロードセル計量センサ](https://www.amazon.co.jp/HX711ロードセルモジュール-24位精度ADモジュール-圧力センサーモジュール-Arduino-重量センサ5KG/dp/B07JL7NP3F)
+校正が必要
 
 ## 画面一覧
 |画面|機能詳細|
