@@ -24,6 +24,12 @@ Raspberry Pi4 Computer Model B 4GB RAM
 - SDカード Sandisk 32GB
 - HDMIケーブルmini
 - ACアダプタ電源
+- [ブレッドボード・ジャンパーワイヤー、オス-メス・オス-オス・メス-メスピッチ2.54mm * 40Pin](https://www.amazon.co.jp/gp/product/B07LG6R78R/ref=ppx_yo_dt_b_asin_title_o00_s00)
+- [AM2320デジタル温度湿度センサー](https://www.amazon.co.jp/gp/product/B07FQPKQ7B/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+- [サンハヤト SAD-101 ニューブレッドボード](https://www.amazon.co.jp/gp/product/B00DSKCS68/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+- [5MP 1080P Camera for raspberry pi 4 Model b カメラモジュールraspberryカメラモ赤外線ケース付き夜間LED](https://www.amazon.co.jp/gp/product/B07T5DZY73/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+- [デジタルロードセル 電子スケール ロードセル計量センサ 重量センサ5KG](https://www.amazon.co.jp/gp/product/B07JL7NP3F/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+
 
 ### 動画の撮影と転送
 [Amazon Kinesis Video Streams](https://aws.amazon.com/jp/kinesis/video-streams/)を使う<br>S3への動画保存も可能
