@@ -20,6 +20,7 @@ Raspberry Pi4 Computer Model B 4GB RAM
 - サイズ：85×56×18mm
 ### 参考
 [Raspberry PiのGPIOピン配置を確認する](https://www.bioerrorlog.work/entry/raspberry-pi-pinout)
+![image](https://user-images.githubusercontent.com/61900540/229264315-a3830e2e-472c-47b3-8aab-d9c2e8be7b7e.png)
 
 ### 購入済み
 - Raspberry Pi4 Computer Model B 4GB RAM
