@@ -18,6 +18,8 @@ Raspberry Pi4 Computer Model B 4GB RAM
 - Bluetooth：Bluetooth5.0
 - 電源：USB type Cソケット 5V 3.0A / 2.54mm ピンヘッダー / PoE（要オプションPoE HAT）
 - サイズ：85×56×18mm
+### 参考
+[Raspberry PiのGPIOピン配置を確認する](https://www.bioerrorlog.work/entry/raspberry-pi-pinout)
 
 ### 購入済み
 - Raspberry Pi4 Computer Model B 4GB RAM
